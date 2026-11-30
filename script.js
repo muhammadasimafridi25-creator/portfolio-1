@@ -55,7 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const typingElement = document.getElementById('typing-text');
     const words = [
         "Web Developer",
-        "PHP & MySQLi Developer",
+        "PHP & MySQL Developer",
         "WordPress Specialist",
         "Bootstrap & Responsive UI Designer",
         "JavaScript & Frontend Developer"
